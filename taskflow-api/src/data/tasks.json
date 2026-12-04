@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "title": "Express.js Sunucu Kurulumu",
+    "description": "Node.js ve Express.js kullanılarak temel API sunucusunun ayağa kaldırılması.",
+    "status": "completed",
+    "priority": "high",
+    "assignee": "Ahmet Emir",
+    "createdAt": "2026-12-01T09:00:00.000Z",
+    "updatedAt": "2026-12-01T14:30:00.000Z"
+  },
+  {
+    "id": 2,
+    "title": "Görev CRUD endpointlerinin geliştirilmesi",
+    "description": "Ekleme, listeleme, detay, güncelleme ve silme uçlarının yazılması.",
+    "status": "completed",
+    "priority": "medium",
+    "assignee": "nesrin kaya",
+    "createdAt": "2026-12-02T10:15:00.000Z",
+    "updatedAt": "2026-12-04T15:09:01.642Z"
+  },
+  {
+    "id": 4,
+    "title": "Logger middleware testi",
+    "description": "Tüm isteklerin log dosyasına yazıldığının doğrulanması.",
+    "status": "in-progress",
+    "priority": "high",
+    "assignee": "Ayşe binici",
+    "createdAt": "2026-12-04T15:02:36.633Z",
+    "updatedAt": "2026-12-04T15:02:36.633Z"
+  },
+  {
+    "id": 5,
+    "title": "Logger middleware testi",
+    "description": "Tüm isteklerin log dosyasına yazıldığının doğrulanması.",
+    "status": "in-progress",
+    "priority": "high",
+    "assignee": "Ayşe binici",
+    "createdAt": "2026-12-04T15:09:01.473Z",
+    "updatedAt": "2026-12-04T15:09:01.473Z"
+  }
+]
